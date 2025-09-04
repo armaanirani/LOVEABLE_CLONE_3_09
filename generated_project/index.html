@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Calculator</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header>
+    <h1>Calculator</h1>
+  </header>
+  <main id="calculator" aria-label="Calculator container">
+    <div id="display" role="textbox" aria-label="Calculator display">0</div>
+    <div id="keypad" aria-label="Calculator keypad">
+      <button class="btn" aria-label="Clear" data-action="clear">C</button>
+      <button class="btn" aria-label="Backspace" data-action="backspace">⌫</button>
+      <button class="btn" aria-label="Divide" data-action="operator" data-value="/">/</button>
+      <button class="btn" aria-label="Multiply" data-action="operator" data-value="*">*</button>
+
+      <button class="btn" aria-label="7" data-action="digit" data-value="7">7</button>
+      <button class="btn" aria-label="8" data-action="digit" data-value="8">8</button>
+      <button class="btn" aria-label="9" data-action="digit" data-value="9">9</button>
+      <button class="btn" aria-label="Subtract" data-action="operator" data-value="-">-</button>
+
+      <button class="btn" aria-label="4" data-action="digit" data-value="4">4</button>
+      <button class="btn" aria-label="5" data-action="digit" data-value="5">5</button>
+      <button class="btn" aria-label="6" data-action="digit" data-value="6">6</button>
+      <button class="btn" aria-label="Add" data-action="operator" data-value="+">+</button>
+
+      <button class="btn" aria-label="1" data-action="digit" data-value="1">1</button>
+      <button class="btn" aria-label="2" data-action="digit" data-value="2">2</button>
+      <button class="btn" aria-label="3" data-action="digit" data-value="3">3</button>
+      <button class="btn" aria-label="Equals" data-action="equals">=</button>
+
+      <button class="btn" aria-label="0" data-action="digit" data-value="0">0</button>
+      <button class="btn" aria-label="Decimal point" data-action="digit" data-value=".">.</button>
+    </div>
+  </main>
+  <footer>
+    <p aria-hidden="true">Accessible calculator UI prototype.</p>
+  </footer>
+</body>
+</html>
